@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\KovalenkoTest\bin\Debug\KovalenkoTest.exe.config
+C:\Users\User\source\repos\KovalenkoTest\bin\Debug\KovalenkoTest.exe
+C:\Users\User\source\repos\KovalenkoTest\bin\Debug\KovalenkoTest.pdb
+C:\Users\User\source\repos\KovalenkoTest\bin\Debug\KovalenkoLibraryLib.dll
+C:\Users\User\source\repos\KovalenkoTest\bin\Debug\KovalenkoLibraryLib.pdb
+C:\Users\User\source\repos\KovalenkoTest\obj\Debug\KovalenkoTest.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\KovalenkoTest\obj\Debug\KovalenkoTest.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\KovalenkoTest\obj\Debug\Kovalenk.435186CA.Up2Date
+C:\Users\User\source\repos\KovalenkoTest\obj\Debug\KovalenkoTest.exe
+C:\Users\User\source\repos\KovalenkoTest\obj\Debug\KovalenkoTest.pdb
+C:\Users\User\source\repos\KovalenkoTest\obj\Debug\KovalenkoTest.exe.config
